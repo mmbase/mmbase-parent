@@ -408,8 +408,8 @@ Version $Id: pom.xml,v 1.8 2009/02/20 15:21:28 michiel Exp $
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.8.1</version>
         <configuration>
-          <source>8</source>
-          <target>8</target>
+          <!-- release, not source/target: with only those, java.lang.Module (java 9+) clashes with org.mmbase.bridge.Module -->
+          <release>8</release>
           <showDeprecation>true</showDeprecation>
         </configuration>
       </plugin>
